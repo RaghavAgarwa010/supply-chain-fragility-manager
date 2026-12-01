@@ -2,4 +2,7 @@ venv/
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-data/raw/gdlet/
+
+# Report drafts stay out of the repo (Turnitin)
+reports/*.docx
+~$*.docx
